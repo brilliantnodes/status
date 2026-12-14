@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/brilliantnodes.com.ico",
     "slug": "brilliant-nodes-website",
     "status": "up",
-    "uptime": "99.49%",
+    "uptime": "99.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.49%",
-    "uptimeYear": "99.49%",
-    "time": 323,
-    "timeDay": 389,
-    "timeWeek": 384,
-    "timeMonth": 323,
-    "timeYear": 323,
+    "uptimeMonth": "99.50%",
+    "uptimeYear": "99.50%",
+    "time": 326,
+    "timeDay": 438,
+    "timeWeek": 394,
+    "timeMonth": 326,
+    "timeYear": 326,
     "dailyMinutesDown": {
       "2026-11-24": 207
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.83%",
     "uptimeYear": "99.83%",
-    "time": 177,
-    "timeDay": 127,
+    "time": 176,
+    "timeDay": 157,
     "timeWeek": 172,
-    "timeMonth": 177,
-    "timeYear": 177,
+    "timeMonth": 176,
+    "timeYear": 176,
     "dailyMinutesDown": {
       "2026-11-15": 69
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 175,
+    "time": 177,
     "timeDay": 225,
-    "timeWeek": 202,
-    "timeMonth": 175,
-    "timeYear": 175,
+    "timeWeek": 219,
+    "timeMonth": 177,
+    "timeYear": 177,
     "dailyMinutesDown": {}
   }
 ]

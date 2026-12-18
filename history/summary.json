@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/brilliantnodes.com.ico",
     "slug": "brilliant-nodes-website",
     "status": "up",
-    "uptime": "99.55%",
+    "uptime": "99.56%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.53%",
-    "uptimeYear": "99.55%",
-    "time": 349,
-    "timeDay": 282,
-    "timeWeek": 459,
-    "timeMonth": 358,
-    "timeYear": 349,
+    "uptimeYear": "99.56%",
+    "time": 344,
+    "timeDay": 170,
+    "timeWeek": 443,
+    "timeMonth": 355,
+    "timeYear": 344,
     "dailyMinutesDown": {
       "2026-11-24": 207
     }
@@ -32,8 +32,8 @@
     "uptimeYear": "99.85%",
     "time": 175,
     "timeDay": 164,
-    "timeWeek": 160,
-    "timeMonth": 182,
+    "timeWeek": 161,
+    "timeMonth": 184,
     "timeYear": 175,
     "dailyMinutesDown": {
       "2026-11-15": 69
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 173,
-    "timeDay": 106,
-    "timeWeek": 199,
-    "timeMonth": 177,
-    "timeYear": 173,
+    "time": 171,
+    "timeDay": 91,
+    "timeWeek": 174,
+    "timeMonth": 168,
+    "timeYear": 171,
     "dailyMinutesDown": {}
   }
 ]
